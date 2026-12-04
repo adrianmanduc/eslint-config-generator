@@ -1,6 +1,6 @@
 {
   "packageName": "@darraghor/eslint-plugin-nestjs-typed",
-  "version": "7.5.8",
+  "version": "7.5.10",
   "rules": [
     {"name":"all-properties-are-whitelisted","description":"Enforce all properties are whitelisted","url":"https://github.com/darraghoriordan/eslint-plugin-nestjs-typed/blob/main/src/docs/rules/all-properties-are-whitelisted.md","type":"problem","fixable":false,"deprecated":false,"typed":false,"hasOptions":true},
     {"name":"all-properties-have-explicit-defined","description":"Enforce all properties have an explicit defined status decorator","url":"https://github.com/darraghoriordan/eslint-plugin-nestjs-typed/blob/main/src/docs/rules/all-properties-have-explicit-defined.md","type":"problem","fixable":false,"deprecated":false,"typed":false,"hasOptions":true},

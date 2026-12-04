@@ -1,8 +1,8 @@
 {
   "packageName": "typescript-eslint",
-  "version": "8.73.0",
+  "version": "8.74.0",
   "rules": [
-    {"name":"adjacent-overload-signatures","description":"Require that function overload signatures be consecutive","url":"https://typescript-eslint.io/rules/adjacent-overload-signatures","type":"suggestion","fixable":false,"deprecated":false,"typed":false,"hasOptions":false},
+    {"name":"adjacent-overload-signatures","description":"Require that function overload signatures be consecutive","url":"https://typescript-eslint.io/rules/adjacent-overload-signatures","type":"suggestion","fixable":false,"deprecated":false,"typed":false,"hasOptions":true},
     {"name":"array-type","description":"Require consistently using either `T[]` or `Array<T>` for arrays","url":"https://typescript-eslint.io/rules/array-type","type":"suggestion","fixable":true,"deprecated":false,"typed":false,"hasOptions":true},
     {"name":"await-thenable","description":"Disallow awaiting a value that is not a Thenable","url":"https://typescript-eslint.io/rules/await-thenable","type":"problem","fixable":false,"deprecated":false,"typed":true,"hasOptions":true},
     {"name":"ban-ts-comment","description":"Disallow `@ts-<directive>` comments or require descriptions after directives","url":"https://typescript-eslint.io/rules/ban-ts-comment","type":"problem","fixable":false,"deprecated":false,"typed":false,"hasOptions":true},
