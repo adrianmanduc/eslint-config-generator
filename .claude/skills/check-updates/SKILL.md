@@ -24,7 +24,7 @@ It prints one row per package (installed, catalog, latest) and exits with 1
 when something needs attention. Read the status column:
 
 - `update available`: a newer release exists.
-- `catalog is stale`: a package was upgraded without `pnpm catalog`.
+- `catalog is stale`: a package was upgraded without `pnpm run catalog`.
 - `latest adds/DROPS ESLint N support`: the plugin's peer range changes. This
   changes what the generator tells users, so call it out explicitly.
 - A line under "Needs attention" about a new ESLint major: see step 4.
@@ -43,7 +43,7 @@ Use the command the report prints. It looks like:
 
 ```bash
 pnpm add -D <package>@latest ...
-pnpm catalog
+pnpm run catalog
 ```
 
 Notes:
@@ -61,7 +61,7 @@ Notes:
 
 ## 3. Review what changed
 
-`pnpm catalog` rewrites the JSON catalogs. Review the diff, do not just commit
+`pnpm run catalog` rewrites the JSON catalogs. Review the diff, do not just commit
 it:
 
 ```bash
@@ -73,7 +73,7 @@ Look for, and tell the user about:
 - **Removed or renamed rules.** A preset in `presets.ts` that references one
   fails `registry.test.ts`; fix the preset.
 - **Changed shared configs.** A config id that disappeared makes
-  `pnpm catalog` throw; update the plugin definition's `configs`.
+  `pnpm run catalog` throw; update the plugin definition's `configs`.
 - **Changed peer range** in `catalog/manifest.json`. If a plugin now supports
   or no longer supports an ESLint major, update any copy that states it (for
   example the Unicorn description in `messages/en/generator.json`).
@@ -90,7 +90,7 @@ the user and, if they want it:
 2. Install its `@eslint/js` under an alias and add it to `CORE_JS_PACKAGES` in
    `scripts/generate-rule-catalog.mjs` and to the loader in
    `catalog/index.ts`.
-3. Run `pnpm catalog` and check each plugin's peer range against the new
+3. Run `pnpm run catalog` and check each plugin's peer range against the new
    major.
 4. Decide with the user whether to drop the oldest major.
 

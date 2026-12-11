@@ -1,6 +1,6 @@
 {
   "packageName": "eslint-plugin-n",
-  "version": "18.5.0",
+  "version": "18.6.0",
   "rules": [
     {"name":"callback-return","description":"require `return` statements after callbacks","url":"https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/callback-return.md","type":"suggestion","fixable":false,"deprecated":false,"typed":false,"hasOptions":true},
     {"name":"exports-style","description":"enforce either `module.exports` or `exports`","url":"https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/exports-style.md","type":"suggestion","fixable":true,"deprecated":false,"typed":false,"hasOptions":true},
@@ -46,6 +46,7 @@
     {"name":"prefer-promises/dns","description":"enforce `require(\"dns\").promises`","url":"https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/prefer-promises/dns.md","type":"suggestion","fixable":false,"deprecated":false,"typed":false,"hasOptions":false},
     {"name":"prefer-promises/fs","description":"enforce `require(\"fs\").promises`","url":"https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/prefer-promises/fs.md","type":"suggestion","fixable":false,"deprecated":false,"typed":false,"hasOptions":false},
     {"name":"process-exit-as-throw","description":"require that `process.exit()` expressions use the same code path as `throw`","url":"https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/process-exit-as-throw.md","type":"problem","fixable":false,"deprecated":false,"typed":false,"hasOptions":false},
+    {"name":"require-child-process-timeout","description":"require a timeout or signal for child processes","url":"https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/require-child-process-timeout.md","type":"problem","fixable":false,"deprecated":false,"typed":false,"hasOptions":false},
     {"name":"shebang","description":"require correct usage of hashbang","url":"https://github.com/eslint-community/eslint-plugin-n/blob/HEAD/docs/rules/hashbang.md","type":"problem","fixable":true,"deprecated":true,"typed":false,"hasOptions":true}
   ],
   "configs": {

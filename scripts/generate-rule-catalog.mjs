@@ -1,6 +1,6 @@
 /**
  * Builds the rule catalog in src/features/generator/catalog/ from the plugin
- * packages installed as devDependencies. Run with `pnpm catalog` after adding a
+ * packages installed as devDependencies. Run with `pnpm run catalog` after adding a
  * plugin definition or upgrading a plugin package.
  *
  * The plugin definitions are TypeScript; Node strips the types on import.

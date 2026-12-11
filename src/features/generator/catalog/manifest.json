@@ -5,12 +5,12 @@
     "ruleCount": 292
   },
   "import-x": {
-    "version": "4.18.1",
+    "version": "4.19.0",
     "eslintPeerRange": "^8.57.0 || ^9.0.0 || ^10.0.0",
-    "ruleCount": 51
+    "ruleCount": 52
   },
   "jest": {
-    "version": "29.17.1",
+    "version": "29.17.4",
     "eslintPeerRange": "^8.57.0 || ^9.0.0 || ^10.0.0",
     "ruleCount": 71
   },
@@ -20,19 +20,19 @@
     "ruleCount": 39
   },
   "nestjs": {
-    "version": "7.5.8",
+    "version": "7.5.10",
     "eslintPeerRange": ">=9.18.0",
     "ruleCount": 25
   },
   "next": {
-    "version": "16.4.6",
+    "version": "16.5.1",
     "eslintPeerRange": null,
     "ruleCount": 22
   },
   "node": {
-    "version": "18.5.0",
+    "version": "18.6.0",
     "eslintPeerRange": ">=8.57.1",
-    "ruleCount": 45
+    "ruleCount": 46
   },
   "perfectionist": {
     "version": "5.14.0",
@@ -60,7 +60,7 @@
     "ruleCount": 2
   },
   "stylistic": {
-    "version": "6.0.1",
+    "version": "6.1.0",
     "eslintPeerRange": "^9.0.0 || ^10.0.0",
     "ruleCount": 96
   },
@@ -70,12 +70,12 @@
     "ruleCount": 9
   },
   "tanstack-query": {
-    "version": "5.107.1",
+    "version": "5.108.7",
     "eslintPeerRange": "^8.57.0 || ^9.0.0 || ^10.0.0",
     "ruleCount": 8
   },
   "typescript": {
-    "version": "8.73.0",
+    "version": "8.75.0",
     "eslintPeerRange": "^8.57.0 || ^9.0.0 || ^10.0.0",
     "ruleCount": 137
   },

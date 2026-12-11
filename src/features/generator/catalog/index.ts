@@ -4,7 +4,7 @@ import type { PluginId } from "../plugins";
 import type { EslintMajor, PluginCatalog, PluginManifestEntry } from "../types";
 
 /**
- * Lazy loaders for the generated rule catalogs (`pnpm catalog`). Each catalog
+ * Lazy loaders for the generated rule catalogs (`pnpm run catalog`). Each catalog
  * is its own chunk, fetched when its plugin is first used.
  */
 type CatalogModule = { default: unknown };

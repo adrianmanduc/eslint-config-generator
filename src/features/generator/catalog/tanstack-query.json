@@ -1,6 +1,6 @@
 {
   "packageName": "@tanstack/eslint-plugin-query",
-  "version": "5.107.1",
+  "version": "5.108.7",
   "rules": [
     {"name":"exhaustive-deps","description":"Exhaustive deps rule for useQuery","url":"https://tanstack.com/query/latest/docs/eslint/exhaustive-deps","type":"problem","fixable":false,"deprecated":false,"typed":false,"hasOptions":true},
     {"name":"infinite-query-property-order","description":"Ensure correct order of inference sensitive properties for infinite queries","url":"https://tanstack.com/query/latest/docs/eslint/infinite-query-property-order","type":"problem","fixable":true,"deprecated":false,"typed":false,"hasOptions":false},

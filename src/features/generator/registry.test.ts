@@ -54,7 +54,7 @@ describe("plugin registry", () => {
     const packageFile = path.join(process.cwd(), "node_modules", plugin?.packageName ?? "", "package.json");
     const installed = JSON.parse(readFileSync(packageFile, "utf8")) as { version: string };
 
-    // A mismatch means a plugin was upgraded without running `pnpm catalog`.
+    // A mismatch means a plugin was upgraded without running `pnpm run catalog`.
     expect(manifest[pluginId].version).toBe(installed.version);
   });
 

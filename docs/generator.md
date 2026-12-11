@@ -123,7 +123,7 @@ add its legacy name to `LEGACY_PLUGIN_NAMES`.
 ## The rule catalog
 
 Rule names, descriptions, docs links and the contents of every shared config
-are not written by hand. `pnpm catalog` runs
+are not written by hand. `pnpm run catalog` runs
 `scripts/generate-rule-catalog.mjs`, which imports each plugin package (they
 are devDependencies for this purpose) and writes `catalog/<id>.json` plus
 `catalog/manifest.json`.
@@ -146,7 +146,7 @@ plugin supports and a new ESLint major the generator does not offer, and it
 exits with 1 when something needs attention. `--offline` skips the registry
 and only checks the catalog against the installed packages.
 
-After upgrading a package, run `pnpm catalog` and review the catalog diff:
+After upgrading a package, run `pnpm run catalog` and review the catalog diff:
 it shows which rules and shared configs changed. `registry.test.ts` fails
 when a plugin was upgraded without regenerating.
 
@@ -161,7 +161,7 @@ when a plugin was upgraded without regenerating.
 4. Add its description under `plugins.descriptions` in
    `messages/en/generator.json`.
 5. Add it to the plugin table in `README.md`.
-6. Run `pnpm catalog`, then `pnpm test`.
+6. Run `pnpm run catalog`, then `pnpm test`.
 
 The tests catch a missed step: `registry.test.ts` checks the catalog, the
 loader and the copy, and `generated-config.eslint.test.ts` loads a config that
