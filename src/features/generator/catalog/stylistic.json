@@ -1,6 +1,6 @@
 {
   "packageName": "@stylistic/eslint-plugin",
-  "version": "6.0.1",
+  "version": "6.1.0",
   "rules": [
     {"name":"array-bracket-newline","description":"Enforce linebreaks after opening and before closing array brackets","url":"https://eslint.style/rules/array-bracket-newline","type":"layout","fixable":true,"deprecated":true,"typed":false,"hasOptions":true},
     {"name":"array-bracket-spacing","description":"Enforce consistent spacing inside array brackets","url":"https://eslint.style/rules/array-bracket-spacing","type":"layout","fixable":true,"deprecated":true,"typed":false,"hasOptions":true},

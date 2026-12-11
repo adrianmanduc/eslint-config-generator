@@ -74,15 +74,17 @@ The component system can be previewed at http://localhost:3150/dev/theme-playgro
 | `pnpm typecheck` | Generate route types and run `tsc` |
 | `pnpm test` | Run the Vitest suite once |
 | `pnpm test:watch` | Vitest in watch mode |
-| `pnpm catalog` | Regenerate the rule catalog from the installed ESLint plugins |
+| `pnpm run catalog` | Regenerate the rule catalog from the installed ESLint plugins |
 | `pnpm check:updates` | Report outdated plugins and a stale catalog |
+
+`catalog` needs `pnpm run`: without it, pnpm runs its own built-in `pnpm catalog` command instead of this script.
 
 ## How it works
 
 Everything lives in `src/features/generator/`:
 
 - **Plugin definitions** (`plugins/`) are plain data: the package, its import name, its shared configs and how they are referenced.
-- **The rule catalog** (`catalog/`) is generated. `pnpm catalog` imports each plugin package, which is installed as a devDependency for this purpose, and records every rule and what each shared config sets. Nothing in it is written by hand.
+- **The rule catalog** (`catalog/`) is generated. `pnpm run catalog` imports each plugin package, which is installed as a devDependency for this purpose, and records every rule and what each shared config sets. Nothing in it is written by hand.
 - **The output** (`generate-config.ts`) turns the editor state into `eslint.config.mjs` (or `.ts`) and the list of packages to install.
 - **Tests** load every preset, and every plugin with and without its shared configs, in the real ESLint.
 
@@ -100,7 +102,7 @@ This compares, for every plugin, the installed version, the version the catalog 
 
 ```bash
 pnpm add -D <package>@latest
-pnpm catalog
+pnpm run catalog
 pnpm test
 ```
 

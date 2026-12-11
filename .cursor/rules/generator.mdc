@@ -9,4 +9,4 @@ alwaysApply: false
 
 For changes to the generator, read and follow `docs/generator.md` and the
 "Generator rules" section of `AGENTS.md`. Never edit the generated files in
-`src/features/generator/catalog/` by hand; run `pnpm catalog` instead.
+`src/features/generator/catalog/` by hand; run `pnpm run catalog` instead.

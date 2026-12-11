@@ -98,7 +98,7 @@ for (const target of targets) {
   }
 
   if (target.catalog && target.catalog !== installed.version) {
-    notes.push("catalog is stale: run pnpm catalog");
+    notes.push("catalog is stale: run pnpm run catalog");
     problems.push(`${target.label}: catalog was generated from ${target.catalog}, installed is ${installed.version}`);
   }
 
@@ -178,7 +178,7 @@ if (outdated.length > 0) {
     console.info("  pnpm add -E next@latest && pnpm add -DE eslint-config-next@latest");
   }
 
-  console.info("  pnpm catalog && pnpm test && pnpm lint && pnpm typecheck");
+  console.info("  pnpm run catalog && pnpm test && pnpm lint && pnpm typecheck");
   console.info("");
 }
 

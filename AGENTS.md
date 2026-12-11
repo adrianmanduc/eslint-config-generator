@@ -33,7 +33,7 @@ src/features/generator/import-eslintrc.ts   Legacy .eslintrc (JSON) to state
 src/app/[preset]/page.tsx            One static page per preset (/nextjs, …)
 src/features/generator/components/   Editor UI
 messages/en/generator.json           All generator copy
-scripts/generate-rule-catalog.mjs    Builds the catalog (pnpm catalog)
+scripts/generate-rule-catalog.mjs    Builds the catalog (pnpm run catalog)
 scripts/check-updates.mjs            Reports outdated plugins (pnpm check:updates)
 ```
 
@@ -61,14 +61,14 @@ These are the invariants that keep the generated configs correct.
 
 - **The catalog is generated.** Never edit `catalog/*.json` or
   `catalog/manifest.json` by hand. Change a plugin definition or upgrade the
-  package, then run `pnpm catalog` and commit the result. A test fails when
+  package, then run `pnpm run catalog` and commit the result. A test fails when
   the catalog and the installed package versions disagree.
 - **Plugin definitions are plain data** with type-only imports, because
   `scripts/*.mjs` import them directly through Node's type stripping. Do not
   add runtime imports, functions or `@/` aliases to `plugins/<id>.ts`.
 - **Verify plugin facts against the package, not from memory.** Config names,
   accessors and peer ranges change between releases. Inspect the installed
-  package; `pnpm catalog` throws when an accessor is wrong.
+  package; `pnpm run catalog` throws when an accessor is wrong.
 - **Never install a second `eslint` package.** Its binary shadows the one this
   repository lints with. ESLint 10's recommended config comes from the
   `eslint-js-v10` alias instead.
